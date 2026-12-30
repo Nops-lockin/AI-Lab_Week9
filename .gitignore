@@ -1,0 +1,5 @@
+# Virtual Environment (Critical for your .venv folder)
+/.venv/
+
+# Test file for streamlit
+/tst.py
